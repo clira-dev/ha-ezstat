@@ -1,0 +1,19 @@
+send:
+  fields:
+    stat:
+      required: true
+      example: "garage.door_opened"
+      selector:
+        text:
+    value:
+      example: 21.5
+      selector:
+        number:
+          mode: box
+          step: any
+    count:
+      example: 1
+      selector:
+        number:
+          mode: box
+          min: 1

@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect EzStat",
+        "description": "Paste your EzStat API key (from https://ezstat.dev). Free plan: 10 stats, 300k datapoints a month, no card.",
+        "data": { "api_key": "API key", "prefix": "Stat name prefix" }
+      }
+    },
+    "error": { "invalid_auth": "That API key was rejected.", "cannot_connect": "Could not reach api.ezstat.dev." },
+    "abort": { "already_configured": "This EzStat key is already set up." }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sensors to send",
+        "description": "Numeric states of these sensors are sent to EzStat on every change. Each sensor is one stat.",
+        "data": { "entities": "Sensors", "prefix": "Stat name prefix" }
+      }
+    }
+  },
+  "services": {
+    "send": {
+      "name": "Send to EzStat",
+      "description": "Record a value or a count on an EzStat stat.",
+      "fields": {
+        "stat": { "name": "Stat", "description": "Stat name (max 128: letters, numbers, space, . _ -)." },
+        "value": { "name": "Value", "description": "Value to record." },
+        "count": { "name": "Count", "description": "Counter increment (use instead of value)." }
+      }
+    }
+  }
+}

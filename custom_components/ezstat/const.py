@@ -1,0 +1,6 @@
+"""Constants for the EzStat integration."""
+DOMAIN = "ezstat"
+API_BASE = "https://api.ezstat.dev"
+CONF_PREFIX = "prefix"
+CONF_ENTITIES = "entities"
+DEFAULT_PREFIX = "ha"
