@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Connect EzStat",
-        "description": "Paste your EzStat API key (from https://ezstat.dev). Free plan: 10 stats, 300k datapoints a month, no card.",
+        "description": "Paste your EzStat API key (get it at {signup_url}). Free plan: 10 stats, 300k datapoints a month, no card.",
         "data": { "api_key": "API key", "prefix": "Stat name prefix" }
       }
     },
